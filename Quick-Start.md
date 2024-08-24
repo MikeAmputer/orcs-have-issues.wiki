@@ -7,11 +7,16 @@ Then you need to choose a character to play as –– orc or human. As they have
 # Starting as a human
 
 To play as human, click **"Get started"** next to the corresponding line.
-![Get started as human](https://github.com/user-attachments/assets/767631f9-b31f-44eb-b96c-5dc0e4167174)
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/767631f9-b31f-44eb-b96c-5dc0e4167174" alt="Get started as human" width="80%"/>
+</p>
 
 Here, enter a name for your human character in the **Add a title** field, and optionally, write a short description.
 
-![New human](https://github.com/user-attachments/assets/7ee6e147-cb99-4557-95f4-39ad0108a2f3)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7ee6e147-cb99-4557-95f4-39ad0108a2f3" alt="New human" width="80%"/>
+</p>
 
 > You can increase your max HP (health points) if others react with a heart emoji to your character description. 
 
