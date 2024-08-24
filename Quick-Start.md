@@ -1,18 +1,17 @@
 If you want to play the game for the very first time, get familiar with this article to learn all the important peculiarities. 
 
-First, you need to create a new issue in the [**"orcs-have-issues"**](https://github.com/MikeAmputer/orcs-have-issues/issues) repository.
-![New issue](/Images/create-new-issue.png)
+First, you need to create a [new issue](https://github.com/MikeAmputer/orcs-have-issues/issues/new/choose).
 
 Then you need to choose a character to play as –– orc or human. As they have different abilities, the initial gameplay steps will be explained individually for each one.
 
 # Starting as a human
 
 To play as human, click **"Get started"** next to the corresponding line.
-![Get started as human](/Images/get-started-as-human.png)
+![Get started as human](https://github.com/user-attachments/assets/767631f9-b31f-44eb-b96c-5dc0e4167174)
 
 Here, enter a name for your human character in the **Add a title** field, and optionally, write a short description.
 
-![New human](/Images/new-human.png)
+![New human](https://github.com/user-attachments/assets/7ee6e147-cb99-4557-95f4-39ad0108a2f3)
 
 > You can increase your max HP (health points) if others react with a heart emoji to your character description. 
 
@@ -52,7 +51,7 @@ Let's comment on each action:
 Besieging the fortress is important as it can provide numerous perks. You can find a detailed description of all the sieging perks in this article.
 
 Thus, once the actions have been executed, your character state will look as follows:
-![First day stats](/Images/first-day-stats.png)
+![First day stats](https://github.com/user-attachments/assets/e73fb34b-acf5-4c63-a740-cb6c00a0fbc7)
 
 In the top block you may find your current character status after all the actions have been executed.
 
@@ -65,7 +64,7 @@ Here, you may notice that `fight spider-lair` required 47 HP instead of 66 HP. T
 
 Alternatively, if your character description received 1 heart reaction and you starred the repository, you may consider fighting goblins `fight goblin-camp 2` twice instead of working on the mill and fighting spiders as it will help you to reach the 1st level faster.
 
-![First day with goblins](/Images/first-day-stats-advanced.png)
+![First day with goblins](https://github.com/user-attachments/assets/90aee72c-819a-4e16-9cb7-9dea95d921f6)
 
 With this action, you'll receive 18 Exp compared to 7 Exp from the previous option.
 
@@ -80,8 +79,7 @@ siege west
 > [!NOTE]
 > To execute a next-day action, you can either put it in a new comment or edit the existing one.
 
-![1st levelup](/Images/1st-level-achieved.png)
-
+![1st levelup](https://github.com/user-attachments/assets/fbf7b2d4-de6b-4ee9-8b03-996ef9807bb0)
 
 Later on, it may be more advantageous to combine fighting with working on the mill, as it will develop all of your character's skills and abilities.
 
