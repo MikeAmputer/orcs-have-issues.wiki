@@ -12,8 +12,6 @@ Since the main gameplay centers around the confrontation between two races (Orcs
 
 So, let's explain how to quickly start playing the game using a human character as an example.
 
-# Getting Started
-
 Once you've picked a character, enter its name in the **Add a title** field, and optionally, write a short description.
 
 <p align="center">
