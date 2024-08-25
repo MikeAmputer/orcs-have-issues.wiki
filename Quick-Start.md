@@ -55,7 +55,7 @@ You can find the detailed description of all the sieging perks in this article.
 Thus, once the actions have been executed, your character state will look as follows:
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/e73fb34b-acf5-4c63-a740-cb6c00a0fbc7" alt="First day stats" width="60%"/>
+<img src="https://github.com/user-attachments/assets/d577c244-d1e7-4847-ad14-4a621c1f8633" alt="First day stats" width="30%"/>
 
 In the top block you may find your current character status after all the actions have been executed.
 
@@ -64,9 +64,7 @@ In the top block you may find your current character status after all the action
 
 The **Logs** section shows what happens as the result of the actions.
 
-Alternatively, if you starred the repository, consider fighting goblins `fight goblin-camp` instead of working on the mill and fighting spiders. This'll give you 9 HP instead of 7 HP.
-
-If you want to earn extra HP instead of Gold, you can fight goblins twice `fight goblin-camp 2`.
+Alternatively, if you starred the repository, consider fighting goblins `fight goblin-camp` instead of working on the mill and fighting spiders. This'll give you 9 HP instead of 7 HP. If you want to earn extra HP instead of Gold, you can fight goblins twice `fight goblin-camp 2`.
 
 It's more beneficial to combine labor and fight actions within a day, as this allows you to utilize more AP (but it's completely up to you).
 
