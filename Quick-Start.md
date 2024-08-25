@@ -15,7 +15,7 @@ To play as human, click **"Get started"** next to the corresponding line.
 Here, enter a name for your human character in the **Add a title** field, and optionally, write a short description.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/7ee6e147-cb99-4557-95f4-39ad0108a2f3" alt="New human" width="80%"/>
+<img src="https://github.com/user-attachments/assets/7ee6e147-cb99-4557-95f4-39ad0108a2f3" alt="New human" width="55%"/>
 </p>
 
 > You can increase your max HP (health points) if others react with a heart emoji to your character description. 
@@ -32,13 +32,8 @@ Once you've created the character, it will have the following stats:
  - HP (health points): 100
  - AP (action points): 10
  - DEF (defense): 1 (for the human race only)
- - ATK (attacks): 0
- - Gold: 0
- - Materials: 0
- - Weapon Rank: 0
- - Armor Rank: 0
- - Exp (experience): 0
- - Level: 0
+ - ATK (attacks): 1 (for the orc racw only)
+ - Exp (experience) and the other stats: 0
 
 In this case, the recommended actions to start with are mentioned in the character template. They are:
 
@@ -56,7 +51,9 @@ Let's comment on each action:
 Besieging the fortress is important as it can provide numerous perks. You can find a detailed description of all the sieging perks in this article.
 
 Thus, once the actions have been executed, your character state will look as follows:
-![First day stats](https://github.com/user-attachments/assets/e73fb34b-acf5-4c63-a740-cb6c00a0fbc7)
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e73fb34b-acf5-4c63-a740-cb6c00a0fbc7" alt="First day stats" width="60%"/>
 
 In the top block you may find your current character status after all the actions have been executed.
 
@@ -69,7 +66,8 @@ Here, you may notice that `fight spider-lair` required 47 HP instead of 66 HP. T
 
 Alternatively, if your character description received 1 heart reaction and you starred the repository, you may consider fighting goblins `fight goblin-camp 2` twice instead of working on the mill and fighting spiders as it will help you to reach the 1st level faster.
 
-![First day with goblins](https://github.com/user-attachments/assets/90aee72c-819a-4e16-9cb7-9dea95d921f6)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/90aee72c-819a-4e16-9cb7-9dea95d921f6" alt="First day with goblins" width="60%"/>
 
 With this action, you'll receive 18 Exp compared to 7 Exp from the previous option.
 
@@ -84,7 +82,8 @@ siege west
 > [!NOTE]
 > To execute a next-day action, you can either put it in a new comment or edit the existing one.
 
-![1st levelup](https://github.com/user-attachments/assets/fbf7b2d4-de6b-4ee9-8b03-996ef9807bb0)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fbf7b2d4-de6b-4ee9-8b03-996ef9807bb0" alt="1st levelup" width="60%"/>
 
 Later on, it may be more advantageous to combine fighting with working on the mill, as it will develop all of your character's skills and abilities.
 
