@@ -58,7 +58,8 @@ siege west
 The actions allow you to level up your stats (HP, ATK, or DEF) once you achive a next level.
 
 <p align="center">
-<p img src="" alt="Level up available" width="60%"/>
+<img src="https://github.com/user-attachments/assets/21393b05-d1b4-4dca-bc09-71a7a738af0e" alt="Level up available" width="18%"/>
+</p>
 
 The options:
  - `level-up hp`: gives `+10 MAX HP` and `+4 HP` regeneration before sieging a fortress.
