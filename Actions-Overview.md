@@ -18,7 +18,7 @@ Detailed information on requirements as well as reward for each labor action is 
 
 \* _Extra gold you receive for each level achieved (e.g., if you achieved 2nd level and **Gold Per Level** equals 2, you'll get extra 4 Gold)._   
 
-\** _Number of perks to consider during a fortress siege (the more perks, the more reinforcements will be generated to support your side in the battle)._
+\** _Points to consider during a fortress siege (the more points, the more reinforcements will be generated to support your fraction in the battle)._
 
 # Craft actions
 
@@ -29,11 +29,11 @@ craft weapon
 craft armor 
 ```
 
-Each craft rank grants `+1 ATK` or `+1 DEF` respectively. There are 5 rank levels in total. 
+Your current weapon rank and armor rank are used in damage calculation. Additionally, each craft rank grants `+1 ATK` or `+1 DEF` respectively. There are 5 ranks currently available. 
 
-The requirements for each level are detailed in the table below.
+The requirements for each rank are detailed in the table below.
 
-| Level | Gold Required | Materials Required |
+| Rank | Gold Required | Materials Required |
 | ----- | ------------- | ------------------ |
 | 1     | 50            | 10                 |
 | 2     | 150           | 30                 |
@@ -46,7 +46,7 @@ The requirements for each level are detailed in the table below.
 
 Using this action you can buy the required amount of materials, e.g. `buy-materials 10`. 
 
-1 material item costs `10 Gold`. However, holding a fortress  reduces the cost by 10% (the more fortresses you hold, the lower the cost will be).
+1 material base cost is `10 Gold`. However, holding a fortress  reduces the cost by 10% (the more fortresses you hold, the lower the cost will be). For example, if your fraction holds all 3 fortresses, 1 material will cost `7 Gold`.
 
 # Siege actions
 
@@ -70,4 +70,4 @@ level-up atk
 level-up def
 ```
 
-The action grants `+1 ATK` or `+1 DEF` correspondingly. As for HP, it gives you `+10 max HP` as well as provides `+4 HP` regeneration before sieging a fortress.
+The action grants `+1 ATK` or `+1 DEF` correspondingly. As for HP, it gives you `+10 MAX HP` as well as provides `+4 HP` regeneration before sieging a fortress.
