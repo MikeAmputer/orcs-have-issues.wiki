@@ -40,7 +40,7 @@ Information on requirements and rewards for each fight action is provided in the
 | **crypt-elite**          | 4           | 52          | 0                | Undead Skeleton x1,<br> Undead Ghoul x1,<br> Undead Lich x1 |
 
 > [!NOTE]
-> Information on all enemies stats can be found in this article.
+> Information on all enemies stats can be found in [this article](https://github.com/MikeAmputer/orcs-have-issues/wiki/Enemies).
 
 
 # Siege
