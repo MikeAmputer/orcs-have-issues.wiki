@@ -30,14 +30,17 @@ Information on requirements and rewards for each fight action is provided in the
 | Fight Name               | AP Required | Gold Reward | Materials Reward | Enemies                                                          |
 | ------------------------ | ----------- | ----------- | ---------------- | ---------------------------------------------------------------- |
 | **spider-lair**          | 4           | 2           | 1                | Spiderling x3,<br> Spider Guardian x1                            |
-| **spider-lair-elite**    | 4           | 2           | 2                | Spider Scout x1,<br> Spider Ambusher x1,<br> Spider Guardian x2  |
+| **spider-lair-elite**    | 4           | 2           | 2                | Spider Scout x1,<br> Spider Guardian x2,<br> Spider Ambusher x1 |
 | **spider-lair-heroic**   | 4           | 2           | 4                | Spider Guardian x2,<br> Spider Stinger x1,<br> Spider Templar x1 |
 | **goblin-camp**          | 4           | 14          | 0                | Goblin Scavenger x1,<br> Goblin Hunter x1                        |
-| **goblin-camp-elite**    | 4           | 21          | 0                | Goblin Brute x1,<br> Goblin Hunter x2                            |
+| **goblin-camp-elite**    | 4           | 21          | 0                | Goblin Hunter x2,<br> Goblin Brute x1                            |
 | **bandit-hideout**       | 4           | 19          | 0                | Bandit Mugger x1,<br> Bandit Marauder x1                         |
-| **bandit-hideout-elite** | 4           | 34          | 0                | Bandit Enforcer x2,<br> Bandit Marauder x1                       |
+| **bandit-hideout-elite** | 4           | 34          | 0                | Bandit Marauder x1,<br> Bandit Enforcer x2                        |
 | **crypt**                | 4           | 25          | 0                | Undead Skeleton x1,<br> Undead Ghoul x1                          |
 | **crypt-elite**          | 4           | 52          | 0                | Undead Skeleton x1,<br> Undead Ghoul x1,<br> Undead Lich x1 |
+
+> [!NOTE]
+> Information on all enemies stats can be found in this article.
 
 
 # Siege
