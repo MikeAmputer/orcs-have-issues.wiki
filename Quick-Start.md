@@ -56,7 +56,7 @@ Thus, once the actions have been executed, your character state will look as fol
 <p align="center">
 <img src="https://github.com/user-attachments/assets/48bcc8d3-b84c-4134-9b37-827cef432d88" alt="First day stats" width="30%"/>
 
-In the top block you may find your current character status after all the actions have been executed.
+In the top block you can find your current character status after all the actions have been executed.
 
 The **Logs** section shows what happens as the result of the actions.
 
@@ -67,4 +67,4 @@ It's more beneficial to combine labor and fight actions within a day, as this al
 The list of all available actions can be found in this article.
 
 > [!NOTE]
-> To execute a next-day action, you can either put it in a new comment or edit the existing one.
+> To execute a next-day action, you can either put it in a new comment or edit the existing one.   
