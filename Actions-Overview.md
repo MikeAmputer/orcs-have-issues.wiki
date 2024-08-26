@@ -16,7 +16,7 @@ Detailed information on requirements as well as reward for each labor action is 
 | **Forge**      | 7              | 6           | 61          | 2               | 0                | 2                    |
 
 
-\* _Extra gold you receive for each level achieved (e.g., if you achieved 2nd level and **Gold Per Level** equals 2, you'll get extra 4 Gold)._   
+##### \* _Extra gold you receive for each level achieved (e.g., if you achieved 2nd level and **Gold Per Level** equals 2, you'll get extra 4 Gold)._   
 
 \** _Number of perks to consider during a fortress siege (the more perks, the more reinforcements will be generated to support your side in the battle)._
 
