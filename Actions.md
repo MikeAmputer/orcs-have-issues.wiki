@@ -61,7 +61,7 @@ siege west
 The actions allow you to level up your stats (HP, ATK, or DEF) once you achive a next level.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/21393b05-d1b4-4dca-bc09-71a7a738af0e" alt="Level up available" width="18%"/>
+<img src="https://github.com/user-attachments/assets/21393b05-d1b4-4dca-bc09-71a7a738af0e" alt="Level up available" width="21%"/>
 </p>
 
 The options:
