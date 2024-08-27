@@ -21,7 +21,7 @@ Once you've picked a character, enter its name in the **Add a title** field, and
 > [!NOTE] 
 > You can earn extra stats if your character description gets heart emoji reactions. Feel free to add the first reaction yourself and ask your friends to do the same. Additionally, if you star this repository, you'll gain `+1 ATK` and `+1 DEF`. 
 >
-> To see the full list of community perks, check out this article.
+> To see the full list of community perks, [[check out this article|Community-Perks]].
 
 Once you've created the character, it'll have the following stats: 
 
@@ -64,7 +64,7 @@ Alternatively, if you starred the repository, consider fighting goblins `fight g
 
 It's more beneficial to combine labor and fight actions within a day, as this allows you to utilize more AP (but it's completely up to you).
 
-The list of all available actions can be found in this article.
+The list of all available actions can be found in [[this article|Actions]].
 
 > [!NOTE]
 > To execute a next-day action, you can either put it in a new comment or edit the existing one.   
