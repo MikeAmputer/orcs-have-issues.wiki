@@ -1,6 +1,6 @@
 If you want to play the game for the very first time, get familiar with this article to learn all the important peculiarities. 
 
-First, you need to create a [new issue](https://github.com/MikeAmputer/orcs-have-issues/issues/new/choose).
+First, you need to [open a new issue](https://github.com/MikeAmputer/orcs-have-issues/issues/new/choose).
 
 Here, click **"Get started"** next to the character you want to play as –– orc or human. 
 
