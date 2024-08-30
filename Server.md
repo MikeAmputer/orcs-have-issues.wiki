@@ -1,4 +1,4 @@
-The [Dev Server](https://github.com/MikeAmputer/orcs-have-issues/issues/3) is essentially a dedicated issue where you can find the latest updates, including:
+**Server** is essentially a dedicated issue where you can find the latest updates, including:
 
  * **Player Leaderboard:** showcasing the top 20 players by EXP.
  * **Fortress Status:** detailing the current state of all 3 fortresses, including the controlling faction and the perks they've acquired. For more on fortress sieges, [check out this article](https://github.com/MikeAmputer/orcs-have-issues/wiki/Actions#siege).
