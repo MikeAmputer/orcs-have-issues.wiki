@@ -2,7 +2,10 @@
 
 Damage is calculated according to the formula:
 
-$$ Damage=Attack × (1.6+0.1× WeaponRank) + BaseDamage $$
+$$
+\text{Damage} = \left\lfloor \text{Attack} \times (1.6 + 0.1 \times \text{WeaponRank}) + \text{BaseDamage} \right\rfloor
+$$
+
 
 Where
 
