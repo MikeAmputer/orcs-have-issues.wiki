@@ -16,19 +16,19 @@ Where
 > [!NOTE]
 > The final damage value is rounded down.
 
-# Defence formula
+# Defense formula
 
-Post-mitigation damage (the damage your character takes after applying defensive stats and armor effects) is calcultaed according to the formula below:
+Post-mitigation damage (the damage your character takes after applying defensive stats and armor effects) is calculated according to the formula below:
 
 $$
-\text{PostMitigationDamage} = \left\lfloor \frac{\text{Damage}^2}{\text{Damage} + \text{Defence}^{1.2 + 0.1 \times \text{ArmorRank}}} \right\rfloor
+\text{PostMitigationDamage} = \left\lfloor \frac{\text{Damage}^2}{\text{Damage} + \text{Defense}^{1.2 + 0.1 \times \text{ArmorRank}}} \right\rfloor
 $$
 
 Where
 
 * `Damage` – the value obtained from the above damage calculation.
-* `Defence` – your character's `DEF` stat, which can be leveled up throughout the game.
-* `ArmorRank` – the rank of your armor, which you've achived.
+* `Defense` – your character's `DEF` stat, which can be leveled up throughout the game.
+* `ArmorRank` – the rank of your armor, which you've achieved.
   
 > [!NOTE]
 > The final post-mitigation damage value is also rounded down.
