@@ -17,9 +17,8 @@ Where
 
 Post-mitigation damage is calcultaed according to the formula below:
 
-<!-- <p align="center">
-<img src="" alt="Post Mitigation Formula" width="50%"/>
--->
+<p align="center">
+<img src="https://github.com/user-attachments/assets/35fea241-1631-41a5-95a5-aba88326cd7b" alt="Post Mitigation Formula" width="35%"/>
 
 Where
 
