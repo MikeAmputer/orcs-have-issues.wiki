@@ -1,7 +1,7 @@
 **Server** is essentially a dedicated issue where you can find the latest updates, including:
 
  * **Player Leaderboard:** showcasing the top 20 players by EXP.
- * **Fortress Status:** detailing the current state of all 3 fortresses, including the controlling faction and the perks they've acquired. For more on fortress sieges, [check out this article](/Siege.md).
+ * **Fortress Status:** detailing the current state of all 3 fortresses, including the controlling faction and the perks they've acquired. For more on fortress sieges, [[check out this article|Siege]].
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ead5e660-f2ce-42b9-8b4f-17483f50d3f9" alt="Dev Server" width="37%"/>
