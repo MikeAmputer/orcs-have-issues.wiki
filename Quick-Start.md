@@ -49,7 +49,7 @@ Let's comment on each action:
 
 Besieging the fortress is important as it has zero requirements and doesn't affect other actions. Additionally, the battle may grant some EXP, while the fortress holding provides numerous perks. 
 
-You can find the detailed description of all the sieging perks in [this article](/Siege.md#fortress-perks).
+You can find the detailed description of all the sieging perks in [this article](/Siege#fortress-perks).
 
 Thus, once the actions have been executed, your character state will look as follows:
 
