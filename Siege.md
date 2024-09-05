@@ -30,7 +30,7 @@ However, in even-numbered ones, the sorting is random.
 | 12                 | Blademaster           | Paladin            |
 | 20                 | Chieftain             | Captain            |
 
-**Example**: If your Orc fraction has 10 points, you'll get 5 Raiders, 2 Haedhunters, and 1 Berserker.
+**Example**: If your Orc fraction has 10 points, you'll get 5 Raiders, 2 Headhunters, and 1 Berserker.
 
 ## Human faction reinforcements
 
