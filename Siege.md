@@ -1,9 +1,9 @@
 # Simulation
-There are 3 fortresses (Southern, Northern, and Western) to besiege. Fortress sieging takes place at the end of each day, after all other actions have been executed. To participate in a siege, you should use the [`seige` action command](/Actions#siege). 
+There are 3 fortresses (Southern, Northern, and Western) to besiege. Fortress sieging takes place at the end of each day, after all other actions have been executed. To participate in a siege, you should use the [[`seige` action command|Actions#siege]]. 
 
-Before the siege begins, each participant recovers 20% of their `MAX HP` and `+4 HP` for every [HP level-up](/Actions#level-up) they've achieved.
+Before the siege begins, each participant recovers 20% of their `MAX HP` and `+4 HP` for every [[HP level-up|Actions#level-up] they've achieved.
 
-Certain [`labor` actions](/Actions#labor) grant you siege contribution points which generate reinforcements (units) to support your faction in the battle. 
+Certain [[]`labor` actions|Actions#labor]] grant you siege contribution points which generate reinforcements (units) to support your faction in the battle. 
 
 Check [this table](#reinforcement-costs) to see how many contribution points are needed to recruit units for each faction.
 
