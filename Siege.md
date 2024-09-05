@@ -1,20 +1,22 @@
 # Simulation
-There are 3 fortresses (Southern, Northern, and Western) to besiege. Fortress sieging takes place at the end of each day, after all other actions have been executed, provided you’ve selected the corresponding action for the day. 
+There are 3 fortresses (Southern, Northern, and Western) to besiege. Fortress sieging takes place at the end of each day, after all other actions have been executed. 
 
-Before the siege begins, each participant recovers 20% of their MAX HP and `+4 HP` for every level-up they've achieved.
+Before the siege begins, each participant recovers 20% of their `MAX HP` and `+4 HP` for every HP level-up they've achieved.
 
-Certain `labor` actions grant you siege contribution points which generate reinforcements (units) to support your faction in the battle. 
+Certain `labor` actions grant you siege contribution points which generate reinforcements (units) to support your faction in the battle. <!-- add link to labor actions -->
 
 Check [this table](#reinforcement-types) to see how many contribution points are needed to recruit units for each faction.
 
-Additionally, the stats for all types of Human faction units can be found in [this table](#human-faction-reinforcements). The stats for Orc faction units is shown in [this table](#orc-faction-reinforcements).
+See the stats for units of both factions below:
+  
+* [Human faction units](#human-faction-reinforcements)
+* [Orc Faction units](#orc-faction-reinforcements)
 
-Once units for each faction have been recruited, all players and units are organized into battles consisting of 5. The winners of these battles then face off again in groups of 5 and so on until a faction wins.
+Once units for each faction have been recruited, all players and units are organized into 5v5 fights. The survivors of these fights regroup and organize into another fight round and so on until a faction wins. 
 
+For odd-numbered fight rounds, the sorting is based on level. In these rounds, participants are grouped by their levels: top-level Humans face top-level Orcs, middle-level Humans fight middle-level Orcs, and so on.
 
-In these battles, participants are grouped by their levels: top-level Humans face top-level Orcs, middle-level Humans battle middle-level Orcs, and so on.
-
-For odd-numbered battles, the sorting is based on level. However, in even-numbered battles, the sorting is random.
+However, in even-numbered ones, the sorting is random.
 
 # Reinforcement
 
@@ -28,6 +30,7 @@ For odd-numbered battles, the sorting is based on level. However, in even-number
 | 12                 | Blademaster           | Paladin            |
 | 20                 | Chieftain             | Captain            |
 
+**Example**: If your Orc fraction has 10 points, you'll get 5 Raiders, 2 Haedhunters, and 1 Berserker.
 
 ## Human faction reinforcements
 
@@ -50,10 +53,12 @@ For odd-numbered battles, the sorting is based on level. However, in even-number
 | **Blademaster**   | 7     | 110 | 20     | 7       |
 | **Chieftain**     | 10    | 130 | 26     | 10      |
 
-When you defeat any unit, you'll earn EXP calculated using the formula:
+# EXP Reward
+
+When you defeat any unit during a siege, you'll earn EXP calculated using the formula:
 
 $$
-\text{EXP Reward} = 5 + \text{Reinforcement Level} \times 3 
+\text{EXP Reward} = 5 + \text{Enemy Level} \times 3 
 $$
 
 EXP for defeating real players from the opposing faction is also calculated using this formula.
@@ -61,10 +66,10 @@ EXP for defeating real players from the opposing faction is also calculated usin
 
 # Fortress Perks
 
-There're 3 fortresses, each granting unique perks to those who besiege them::
+There're 3 fortresses, each granting perks to those who besiege them::
 
 * **Southern**: grants `+15 HP` and a `-10 %` decrease in material cost.
 * **Northern**: grants `+1 ATK` and a `-10 %` decrease in material cost.
 * **Western**: grants `+1 DEF` and a `-10 %` decrease in material cost.
 
-As fortress sieging occurs at the end of the day, perks for fortress holding are applied on the next day (including the next-day seige).
+As fortress sieging occurs at the end of the day, perks for fortress holding are applied on the next day (including the next-day siege).
