@@ -18,7 +18,7 @@ Detailed information on requirements as well as rewards for each labor action is
 
 \* _Extra gold you receive for each level achieved (e.g., if you achieved 2nd level and **Gold Per Level** equals 2, you'll get extra 4 Gold)._   
 
-\** _Points to consider during a fortress siege (the more points, the more reinforcements will be generated to support your faction in the battle)._
+\** _Points to consider during a fortress siege (the more points, the more [reinforcements](/Siege#reinforcement) will be generated to support your faction in the battle)._
 
 
 # Fight
@@ -54,7 +54,7 @@ siege north
 siege south
 siege west
 ```
-
+Learn more about the siegeing process in [this article](/Siege.md).
 
 # Level-up
 
@@ -79,7 +79,7 @@ craft weapon
 craft armor 
 ```
 
-Your current weapon rank and armor rank are used in damage calculation. Additionally, each craft rank grants `+1 ATK` or `+1 DEF` respectively. There are 5 ranks currently available. 
+Your current weapon rank and armor rank are used in [damage calculation](/Damage-Calculation.md). Additionally, each craft rank grants `+1 ATK` or `+1 DEF` respectively. There are 5 ranks currently available. 
 
 The requirements for each rank are detailed in the table below.
 
