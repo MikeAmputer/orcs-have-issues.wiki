@@ -54,7 +54,7 @@ siege north
 siege south
 siege west
 ```
-Learn more about the siegeing process in [this article](/Siege.md).
+Learn more about the siegeing process in [this article](Siege).
 
 # Level-up
 
