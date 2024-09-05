@@ -54,7 +54,7 @@ siege north
 siege south
 siege west
 ```
-Learn more about the siegeing process in [this article](Siege).
+Learn more about the siegeing process in [[this article|Siege]].
 
 # Level-up
 
@@ -79,7 +79,7 @@ craft weapon
 craft armor 
 ```
 
-Your current weapon rank and armor rank are used in [damage calculation](/Damage-Calculation.md). Additionally, each craft rank grants `+1 ATK` or `+1 DEF` respectively. There are 5 ranks currently available. 
+Your current weapon rank and armor rank are used in [[damage calculation|Damage-Calculation]]. Additionally, each craft rank grants `+1 ATK` or `+1 DEF` respectively. There are 5 ranks currently available. 
 
 The requirements for each rank are detailed in the table below.
 
