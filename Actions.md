@@ -18,7 +18,7 @@ Detailed information on requirements as well as rewards for each labor action is
 
 \* _Extra gold you receive for each level achieved (e.g., if you achieved 2nd level and **Gold Per Level** equals 2, you'll get extra 4 Gold)._   
 
-\** _Points to consider during a fortress siege (the more points, the more [reinforcements](/Siege#reinforcement) will be generated to support your faction in the battle)._
+\** _Points to consider during a fortress siege (the more points, the more [reinforcements](Siege#reinforcement) will be generated to support your faction in the battle)._
 
 
 # Fight
