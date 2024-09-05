@@ -10,7 +10,7 @@ Check [this table](#reinforcement-types) to see how many contribution points are
 See the stats for units of both factions below:
   
 * [Human faction units](#human-faction-reinforcements)
-* [Orc Faction units](#orc-faction-reinforcements)
+* [Orc faction units](#orc-faction-reinforcements)
 
 Once units for each faction have been recruited, all players and units are organized into 5v5 fights. The survivors of these fights regroup and organize into another fight round and so on until a faction wins. 
 
