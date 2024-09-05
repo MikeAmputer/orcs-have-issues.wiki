@@ -14,7 +14,7 @@ Perks allow you to increase your stats. Check out all the available options in t
 
 -  Every 10th reaction grants extra `+2 MAX HP` (e.g., you'll get `+12 MAX HP` for 10 heart reactions).
 
--  Every 30th reaction grants `+1ATK` (i.e., you'll get `+1 ATK` when achieving 30, 60, and 90 reactions).
+-  Every 30th reaction grants `+1 ATK` (i.e., you'll get `+1 ATK` when achieving 30, 60, and 90 reactions).
 
 - Every 30th reaction starting from the 20th reaction grants `+1 DEF` (i.e., you'll get `+1 DEF` when achieving 20, 50, and 80 reactions).
 
