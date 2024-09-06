@@ -1,3 +1,5 @@
+Action commands should be specified in a single comment on your character's issue, with each command separated by a new line. The most recently edited or created comment will be considered the active actions comment. Make sure to edit or create this comment after the previous day's simulation, which occurs daily at 00:00 UTC. Please note that simulations may be delayed by up to 1 hour due to GitHub's cron scheduler.
+
 In this article, you can find all the actions available in the game, along with their descriptions.
 
 # Labor
