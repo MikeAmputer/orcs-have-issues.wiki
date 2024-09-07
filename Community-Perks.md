@@ -18,7 +18,7 @@ Perks allow you to increase your stats. Check out all the available options in t
 
 - Every 30th reaction starting from the 20th reaction grants `+1 DEF` (i.e., you'll get `+1 DEF` when achieving 20, 50, and 80 reactions).
 
-- Every 50th reaction grants `+1 AP` (i.e., you'll get `+1 AP`when achieving 50 and 100 reactions).
+- Every 50th reaction grants `+1 AP` (i.e., you'll get `+1 AP` when achieving 50 and 100 reactions).
 
 
 
