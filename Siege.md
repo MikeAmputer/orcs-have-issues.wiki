@@ -14,9 +14,7 @@ See the stats for units of both factions below:
 
 Once units for each faction have been recruited, all players and units are organized into 5v5 fights. The survivors of these fights regroup and organize into another fight round and so on until a faction wins. 
 
-For odd-numbered fight rounds, the sorting is based on level. In these rounds, participants are grouped by their levels: top-level Humans face top-level Orcs, middle-level Humans fight middle-level Orcs, and so on.
-
-However, in even-numbered ones, the sorting is random.
+For first two fight rounds, the sorting is based on level. In these rounds, participants are grouped by their levels: top-level Humans face top-level Orcs, middle-level Humans fight middle-level Orcs, and so on. The first fight round is ordered by descending level. The second one is ordered by ascending level. Any further rounds are sorted randomly.
 
 # Reinforcement
 
@@ -54,6 +52,7 @@ However, in even-numbered ones, the sorting is random.
 | **Chieftain**     | 10    | 130 | 26     | 10      |
 
 # EXP Reward
+Every victorious participant earns `+5 EXP` for either sieging or defending a fortress. This reward is granted even if the participant did not engage any enemies.
 
 When you defeat any unit during a siege, you'll earn EXP calculated using the formula:
 
